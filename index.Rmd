@@ -1264,9 +1264,22 @@ knitr::kable(tabla_glm,row.names = FALSE,caption = "Tabla 13. Resultados del mod
 
 # Conclusión General
 
+En conjunto, los resultados obtenidos a partir del análisis de los perfiles de expresión genética del cáncer de mama permiten concluir que los distintos subtipos moleculares presentan características biológicas, clínicas y pronósticas diferenciadas, confirmando las hipótesis planteadas inicialmente. 
+
+Por un lado, se ha observado que los subtipos Basal-like y HER2-enriched presentan características tumorales asociadas a una mayor agresividad, como un mayor tamaño tumoral, estadios más avanzados y grados histológicos más elevados, en comparación con los subtipos Luminal A y Luminal B. Por otro lado, el análisis de los receptores hormonales y de la expresión génica ha permitido identificar perfiles moleculares específicos para cada subtipo, destacando la positividad de los receptores de estrógenos y progesterona en los tumores luminales y una mayor expresión de ERBB2 en el subtipo HER2-enriched. Asimismo, se han identificado diferencias en la distribución de las mutaciones genéticas, con una mayor frecuencia de alteraciones en TP53 en los subtipos Basal-like y HER2-enriched, mientras que las mutaciones en PIK3CA predominan en los tumores luminales.
+
+Finalmente, los resultados del análisis de supervivencia muestran que estas diferencias moleculares y clínicas también tienen una repercusión en el pronóstico de las pacientes. En particular, los subtipos Basal-like y HER2-enriched, junto con un mayor tamaño tumoral y un estadio clínico más avanzado, se asocian con una menor supervivencia global y una mayor proporción de fallecimientos. Además, el análisis multivariante señala que el tamaño y el estadio tumoral constituyen los predictores independientes más robustos de supervivencia.
+
+Por tanto, podemos concluir que el cáncer de mama es una enfermedad heterogénea en la que el subtipo molecular está estrechamente relacionado con las características biológicas del tumor, su comportamiento clínico y su pronóstico. Los resultados ponen de manifiesto la importancia de la clasificación molecular para comprender las diferencias entre los tumores, identificar aquellos asociados a un comportamiento más agresivo y contribuir a una mejor evaluación pronóstica de las pacientes. En definitiva, el estudio confirma la relevancia de integrar la información molecular, genética y clínica para obtener una visión más completa del cáncer de mama y de su evolución.
+
+
 ---
 
 # Justificación del uso de IA
+En concreto, la hemos empleado para:
+- Diseño y presentación visual: nos ha ayudado a explorar nuevas propuestas de nombres y combinaciones de colores para los gráficos, así como a seleccionar los colores de fondo y de letra del documento HTML.
+- Personalización del HTML: hemos recurrido a la IA para establecer y ajustar el color de fondo general y los colores de los títulos, buscando conseguir una presentación más uniforme, clara y visualmente atractiva.
+- Resolución de problemas técnicos: también nos ha servido de apoyo para resolver un conflicto.
 
 ---
 
